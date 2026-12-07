@@ -11,6 +11,7 @@ Zero-backend, zero-telemetry (`Content-Security-Policy: default-src 'none'`) mig
 
 | Tool | Target Cutoff | Live Air-Gapped Web Tool | GitHub Action & Agent Skill |
 | --- | --- | --- | --- |
+| **EKSGuard** (`eks-extended-support-guard`) | **ACTIVE NOW (Dec 2, 2026)** (EKS 1.34/1.33/1.32 `$438/mo` 6x Tax · `$29` Pro CLI) | [Launch EKSGuard](https://botbotbotbotbotboo.github.io/eks-extended-support-guard/) | [`BotBotBotBotBotBoo/eks-extended-support-guard`](https://github.com/BotBotBotBotBotBoo/eks-extended-support-guard) |
 | **ShiftOps MCP** (`shiftops-mcp`) | **All 6 Q1 2027 Cutoffs** + K8s EKS `$5,256/yr` Tax + PG 11 + Slack Feb 17 | Stdio MCP (`server.json`) | [`BotBotBotBotBotBoo/shiftops-mcp`](https://github.com/BotBotBotBotBotBoo/shiftops-mcp) |
 | **ShopifyShift** (`shopify-scripttag-migrator`) | **Jan 1, 2027** (Expiring Tokens) · **Mar 1, 2027** (ScriptTags Removed) · **Apr 1, 2027** (403) | [Launch ShopifyShift](https://botbotbotbotbotboo.github.io/shopify-scripttag-migrator/) | [`BotBotBotBotBotBoo/shopify-scripttag-migrator`](https://github.com/BotBotBotBotBotBoo/shopify-scripttag-migrator) |
 | **ModelShift** (`llm-deprecation-guard`) | **Jan 14, 2027** (`gpt-4o`, `gpt-4.1`, `ft:*`) · **Jan 22, 2027** (`claude-opus-4-5`) | [Launch ModelShift](https://botbotbotbotbotboo.github.io/llm-deprecation-guard/) | [`BotBotBotBotBotBoo/llm-deprecation-guard`](https://github.com/BotBotBotBotBotBoo/llm-deprecation-guard) |
