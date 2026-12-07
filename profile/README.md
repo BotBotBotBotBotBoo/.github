@@ -7,10 +7,13 @@ Zero-backend, zero-telemetry (`Content-Security-Policy: default-src 'none'`) mig
 - **ShiftOps Unified MCP Server ([`BotBotBotBotBotBoo/shiftops-mcp`](https://github.com/BotBotBotBotBotBoo/shiftops-mcp))**: One pure-stdlib stdio JSON-RPC 2.0 MCP server for **Claude Code**, **Cursor**, **Windsurf**, and **Codex CLI** auditing all 6 major 2027 cutoffs offline (OpenAI GPT-4o/4.1, Claude 4.5, Shopify ScriptTags/Tokens, Opsgenie Terraform, K8s 1.34/1.35 EKS `$5,256/yr` surcharge, PostgreSQL 11 EOL, and Slack Feb 17 GET/HEAD).
 - **2027 All-Access Pro CLI Bundle (`$149` one-time — `$227` value, instant 3-ZIP download)**: [Get All-Access Bundle](https://buy.polar.sh/polar_cl_XtYneJsYOTmSLEGjcamngFrqgPRouScVEtR9V3XGe9j)
 
+- **AWS Extended Support FinOps Trifecta Bundle (`$69` one-time — `$87` value, 3 ZIPs: EKSGuard + RDSGuard + ValkeyShift)**: [Get AWS FinOps Bundle](https://buy.polar.sh/polar_cl_E1MRknWo7DtQwd2ul0OIHPgqJmCQLeS0rqH0V1l7o0X)
+
 ## Active 2027 Shutdown & Migration Suite
 
 | Tool | Target Cutoff | Live Air-Gapped Web Tool | GitHub Action & Agent Skill |
 | --- | --- | --- | --- |
+| **ValkeyShift** (`elasticache-valkey-guard`) | **Feb 1, 2027** (Redis 6 +80% Tax · Valkey -20% Cut · OpenSearch 2x · `$29` CLI / `$69` AWS Trifecta) | [Launch ValkeyShift](https://botbotbotbotbotboo.github.io/elasticache-valkey-guard/) | [`BotBotBotBotBotBoo/elasticache-valkey-guard`](https://github.com/BotBotBotBotBotBoo/elasticache-valkey-guard) |
 | **RDSGuard** (`rds-extended-support-guard`) | **ACTIVE NOW** (MySQL 8.0 & PG 11-13 `$876-$1,752/vCPU/yr` · PG 14 Mar 1, 2027 · `$29` Pro CLI) | [Launch RDSGuard](https://botbotbotbotbotboo.github.io/rds-extended-support-guard/) | [`BotBotBotBotBotBoo/rds-extended-support-guard`](https://github.com/BotBotBotBotBotBoo/rds-extended-support-guard) |
 | **EKSGuard** (`eks-extended-support-guard`) | **ACTIVE NOW (Dec 2, 2026)** (EKS 1.34/1.33/1.32 `$438/mo` 6x Tax · `$29` Pro CLI) | [Launch EKSGuard](https://botbotbotbotbotboo.github.io/eks-extended-support-guard/) | [`BotBotBotBotBotBoo/eks-extended-support-guard`](https://github.com/BotBotBotBotBotBoo/eks-extended-support-guard) |
 | **ShiftOps MCP** (`shiftops-mcp`) | **All 6 Q1 2027 Cutoffs** + K8s EKS `$5,256/yr` Tax + PG 11 + Slack Feb 17 | Stdio MCP (`server.json`) | [`BotBotBotBotBotBoo/shiftops-mcp`](https://github.com/BotBotBotBotBotBoo/shiftops-mcp) |
