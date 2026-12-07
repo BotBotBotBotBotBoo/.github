@@ -13,6 +13,7 @@ Zero-backend, zero-telemetry (`Content-Security-Policy: default-src 'none'`) mig
 
 | Tool | Target Cutoff | Live Air-Gapped Web Tool | GitHub Action & Agent Skill |
 | --- | --- | --- | --- |
+| **CertShift** (`tls-100day-mtls-guard`) | **Feb 10 – Mar 15, 2027** (SC-081 100-Day TLS & Chrome `clientAuth` EKU mTLS Ban · `$29` CLI) | [Launch CertShift](https://botbotbotbotbotboo.github.io/tls-100day-mtls-guard/) | [`BotBotBotBotBotBoo/tls-100day-mtls-guard`](https://github.com/BotBotBotBotBotBoo/tls-100day-mtls-guard) |
 | **ValkeyShift** (`elasticache-valkey-guard`) | **Feb 1, 2027** (Redis 6 +80% Tax · Valkey -20% Cut · OpenSearch 2x · `$29` CLI / `$69` AWS Trifecta) | [Launch ValkeyShift](https://botbotbotbotbotboo.github.io/elasticache-valkey-guard/) | [`BotBotBotBotBotBoo/elasticache-valkey-guard`](https://github.com/BotBotBotBotBotBoo/elasticache-valkey-guard) |
 | **RDSGuard** (`rds-extended-support-guard`) | **ACTIVE NOW** (MySQL 8.0 & PG 11-13 `$876-$1,752/vCPU/yr` · PG 14 Mar 1, 2027 · `$29` Pro CLI) | [Launch RDSGuard](https://botbotbotbotbotboo.github.io/rds-extended-support-guard/) | [`BotBotBotBotBotBoo/rds-extended-support-guard`](https://github.com/BotBotBotBotBotBoo/rds-extended-support-guard) |
 | **EKSGuard** (`eks-extended-support-guard`) | **ACTIVE NOW (Dec 2, 2026)** (EKS 1.34/1.33/1.32 `$438/mo` 6x Tax · `$29` Pro CLI) | [Launch EKSGuard](https://botbotbotbotbotboo.github.io/eks-extended-support-guard/) | [`BotBotBotBotBotBoo/eks-extended-support-guard`](https://github.com/BotBotBotBotBotBoo/eks-extended-support-guard) |
