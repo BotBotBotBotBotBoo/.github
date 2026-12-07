@@ -11,6 +11,7 @@ Zero-backend, zero-telemetry (`Content-Security-Policy: default-src 'none'`) mig
 
 | Tool | Target Cutoff | Live Air-Gapped Web Tool | GitHub Action & Agent Skill |
 | --- | --- | --- | --- |
+| **RDSGuard** (`rds-extended-support-guard`) | **ACTIVE NOW** (MySQL 8.0 & PG 11-13 `$876-$1,752/vCPU/yr` · PG 14 Mar 1, 2027 · `$29` Pro CLI) | [Launch RDSGuard](https://botbotbotbotbotboo.github.io/rds-extended-support-guard/) | [`BotBotBotBotBotBoo/rds-extended-support-guard`](https://github.com/BotBotBotBotBotBoo/rds-extended-support-guard) |
 | **EKSGuard** (`eks-extended-support-guard`) | **ACTIVE NOW (Dec 2, 2026)** (EKS 1.34/1.33/1.32 `$438/mo` 6x Tax · `$29` Pro CLI) | [Launch EKSGuard](https://botbotbotbotbotboo.github.io/eks-extended-support-guard/) | [`BotBotBotBotBotBoo/eks-extended-support-guard`](https://github.com/BotBotBotBotBotBoo/eks-extended-support-guard) |
 | **ShiftOps MCP** (`shiftops-mcp`) | **All 6 Q1 2027 Cutoffs** + K8s EKS `$5,256/yr` Tax + PG 11 + Slack Feb 17 | Stdio MCP (`server.json`) | [`BotBotBotBotBotBoo/shiftops-mcp`](https://github.com/BotBotBotBotBotBoo/shiftops-mcp) |
 | **ShopifyShift** (`shopify-scripttag-migrator`) | **Jan 1, 2027** (Expiring Tokens) · **Mar 1, 2027** (ScriptTags Removed) · **Apr 1, 2027** (403) | [Launch ShopifyShift](https://botbotbotbotbotboo.github.io/shopify-scripttag-migrator/) | [`BotBotBotBotBotBoo/shopify-scripttag-migrator`](https://github.com/BotBotBotBotBotBoo/shopify-scripttag-migrator) |
